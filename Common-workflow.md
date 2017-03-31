@@ -18,4 +18,12 @@ After completion of your _long_ message execute `/longmessages` or `/lmsgs`. The
 
 To allow LongMessages to intercept the beginning of a command you must prepend `/lmsgs`. Further additions can be made using the normal method.
 
-An example: `/lmsgs /say This text begins here`
+An example:
+
+1. `/lmsgs /say This text begins here`
+2. `goes on here`
+3. `and ends here`
+
+## Executing the command
+
+That's exactly the same as with a message: Execute `/lmsgs` to show the command and click on `[Execute command]`. The executor of the command is still the player!
