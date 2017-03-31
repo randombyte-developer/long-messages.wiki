@@ -26,4 +26,4 @@ An example:
 
 ## Executing the command
 
-That's exactly the same as with a message: Execute `/lmsgs` to show the command and click on `[Execute command]`. The executor of the command is still the player!
+That's exactly the same as with a message: Execute `/lmsgs` to show the stored command and click on `[Execute command]`. The executor of the command is still the player!
