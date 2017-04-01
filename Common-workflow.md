@@ -21,8 +21,8 @@ To allow LongMessages to intercept the beginning of a command you must prepend `
 An example:
 
 1. `/lmsgs /say This text begins here`
-2. `goes on here`
-3. `and ends here`
+2. `goes on here+`
+3. `and ends here+`
 
 ## Executing the command
 
