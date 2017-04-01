@@ -1,6 +1,6 @@
 # Common workflow
 
-_Please read the list of available [Commands](https://github.com/randombyte-developer/long-messages/wiki/Commands-&-Permissions) before._
+_Please read the list of available [commands](https://github.com/randombyte-developer/long-messages/wiki/Commands-&-Permissions) before._
 
 ## Storing a message
 
