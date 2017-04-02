@@ -1,5 +1,5 @@
 # LongMessages
-## Admins
+
 - [Commands & Permissions](https://github.com/randombyte-developer/long-messages/wiki/Commands-&-Permissions)
 - [Common workflow](https://github.com/randombyte-developer/long-messages/wiki/Common-workflow)
 
